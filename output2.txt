@@ -1,0 +1,18 @@
+Enter a whole number greater then 2..
+Then i'll test if its prime
+3
+3 is a prime number!
+Type in yes to try another number, no to quit
+yes
+Enter a whole number greater then 2..
+Then i'll test if its prime
+100
+100 is not a prime number. 
+Type in yes to try another number, no to quit
+yes
+Enter a whole number greater then 2..
+Then i'll test if its prime
+54
+54 is not a prime number. 
+Type in yes to try another number, no to quit
+no

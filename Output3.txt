@@ -1,0 +1,7 @@
+Enter the name of the input file
+Please use .txt file format example(Grades.txt)
+C:/Users/rcutl/OneDrive/Desktop/grades.txt
+Please provide the name of the file to use for 
+C:/Users/rcutl/OneDrive/Desktop/outputlalala.txt
+Your grades where processed and was sent to:
+C:\Users\rcutl\OneDrive\Desktop\outputlalala.txt

@@ -1,0 +1,6 @@
+The amount of letter grades you have is as follows
+3 A's
+2 B's
+1 C's
+1 D's
+1 F's
